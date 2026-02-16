@@ -40,7 +40,10 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.5rem 1rem;
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  background-color: var(--white);
 }
 
 .header-logo {
@@ -117,6 +120,7 @@ nav.mob-menu ul li {
 .mob-menu ul li a {
   text-decoration: none;
   color: black;
+  font-size: 18px;
 }
 
 .first-container {
